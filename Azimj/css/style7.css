@@ -1,0 +1,57 @@
+/* style.css — Bobur slaydlar uchun maxsus dizayn */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.slide {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #000000;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+    transition: 0.4s ease;
+    border-left: 12px solid #4c5ac7;
+}
+
+.slide:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 22px 48px rgba(0,0,0,0.30);
+    background: #282847;
+}
+
+.slide h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.slide p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.slide-img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    transition: 0.35s ease;
+    filter: brightness(0.9);
+}
+
+.slide-img:hover {
+    transform: scale(1.08);
+    filter: brightness(1);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.40);
+}

@@ -1,0 +1,64 @@
+/* style.css — Behbudiy slaydlar uchun maxsus dizayn */
+
+/* Umumiy sahifa ko‘rinishi */
+body {
+    margin: 0;
+    padding: 0;
+    background: #e8e8f3;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Har bir slayd quti */
+.slide {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+    transition: 0.4s ease;
+    border-left: 10px solid #5c6bc0; /* chiroyli rangli chiziq */
+}
+
+/* Hover bo‘lganda slayd ko‘tariladi */
+.slide:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.28);
+    background: #f8f8ff;
+}
+
+/* Sarlavhalar */
+.slide h1 {
+    font-size: 42px;
+    color: #333;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Matn */
+.slide p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* Rasm */
+.slide-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    transition: 0.35s ease;
+    filter: brightness(0.9);
+}
+
+/* Hover bo‘lganda rasm kattalashadi */
+.slide-img:hover {
+    transform: scale(1.07);
+    filter: brightness(1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
